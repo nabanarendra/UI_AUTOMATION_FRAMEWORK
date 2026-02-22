@@ -1,0 +1,6 @@
+TEST CASE        : Gmail_Login
+FAILED STEP      : Open gmail url
+ACTION           : open_url
+LOCATOR KEY      : URL
+TEST DATA        : url=https://accounts.google.com
+ERROR            : Error('Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n  - navigating to "url=https://accounts.google.com", waiting until "load"\n')

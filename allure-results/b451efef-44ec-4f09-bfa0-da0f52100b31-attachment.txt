@@ -1,0 +1,6 @@
+TEST CASE        : Gmail_Login
+FAILED STEP      : assert with the password URL 
+ACTION           : assert_url
+LOCATOR KEY      : N/A
+TEST DATA        : challenge/pwd
+ERROR            : AssertionError()

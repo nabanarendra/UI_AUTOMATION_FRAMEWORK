@@ -1,0 +1,6 @@
+TEST CASE        : Gmail_Login
+FAILED STEP      : assert with the password URL 
+ACTION           : assert_visible
+LOCATOR KEY      : PASSWORD_FIELD
+TEST DATA        : 
+ERROR            : AssertionError('Element \'PASSWORD_FIELD\' not visible.\nLocator used: //*[@type="password"]')

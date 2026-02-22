@@ -1,0 +1,4 @@
+Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("//*[@type=\"password\"]") to be visible
+    15 × locator resolved to hidden <input class="Hvu6D" tabindex="-1" type="password" jsname="RHeR4d" aria-hidden="true" spellcheck="false" name="hiddenPassword"/>

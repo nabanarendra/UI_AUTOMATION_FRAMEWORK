@@ -1,0 +1,20 @@
+browser:
+  name: chromium        # chromium / firefox / webkit
+  version: latest
+  headless: false
+  cache_enabled: true
+  window_width: 1280
+  window_height: 800
+  os: windows
+
+
+framework:
+  suites:
+    - sanity_suite.xlsx
+
+execution:
+  step_retry_count: 2
+  stop_on_step_failure: false
+
+report:
+  screenshot_on_failure: true
